@@ -1,0 +1,55 @@
+{
+  "version": "v1",
+  "split": {
+    "train": [
+      "2016-01-01",
+      "2021-12-31"
+    ],
+    "select": [
+      "2022-01-01",
+      "2023-12-31"
+    ],
+    "check": [
+      "2024-01-01",
+      "2026-12-23"
+    ],
+    "whole": [
+      "2016-01-01",
+      "2026-12-23"
+    ]
+  },
+  "cash": [
+    10000,
+    20000
+  ],
+  "risk": [
+    0.01,
+    0.005
+  ],
+  "bp": [
+    5,
+    10
+  ],
+  "seed": 443013,
+  "blocks": 3000,
+  "months": 3,
+  "candidates": {
+    "rally": "high",
+    "giveback": "low",
+    "speed": "high",
+    "peer_up": "high"
+  },
+  "space": "train top 40% of room %",
+  "ratio": 1.5,
+  "selection": "Each object uses one fixed direction, two adjacent end quintiles vs all, both positive and above mean training net, both positive in selection. Keep only if selection account beats cash and base, paired lower >0. At most top two by selection gain, require marginal improvement if both. Space/ratio diagnostic only. Timing, alarm descriptive absent long verified data. Primary time2 exit must also beat cash and base with lower>0 in selection and positive delta in train with positive delta both neighbours. Else reference. No deployment without auction evidence.",
+  "post": "previous trading day turnover proxy from 2026-07-06, no queue evidence. Zero or hypothetical complete",
+  "order": "prior close cutoff strict; equal unfilled, 1% actual interval volume cap for minute; 5bp separate each side; check first complete bar after open for reaction",
+  "structure": "19 prior lower strictly, H strict, count since last strictly new high incl before R, W after R; suspended bars excluded; 60-day U; compound exchange previous-close ratio to then-known units",
+  "floor": [
+    100,
+    30,
+    12
+  ],
+  "DD": 0.2,
+  "concentration": 3
+}

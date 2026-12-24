@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+data/
+work/
+results/
+offline*/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+/min.csv
+/manifest.csv
+/daily_manifest.csv
