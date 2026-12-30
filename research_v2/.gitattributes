@@ -1,0 +1,2 @@
+# Keep the SHA-256 fingerprints of the frozen Windows inputs and outputs.
+* -text whitespace=cr-at-eol

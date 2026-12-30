@@ -1,0 +1,1432 @@
+{
+  "DAILY_ONLY": {
+    "stage": "daily",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "DAILY_SIMPLE": {
+    "stage": "daily",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null
+  },
+  "DAILY_H": {
+    "stage": "daily",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_E": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_SIMPLE": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null
+  },
+  "H_E": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_D": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_D_price": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "M_E_price": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "H_D": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "H_D_price": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "H_E_price": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "M_first": {
+    "stage": "E",
+    "arm": "first",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_line": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line"
+  },
+  "M_highflat": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "highflat"
+  },
+  "M_lag": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "lag"
+  },
+  "M_dynamic": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "dynamic"
+  },
+  "M_prev": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "prev": true
+  },
+  "M_free": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": null
+  },
+  "M_positive": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": 0
+  },
+  "M_15": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": 1.5
+  },
+  "H_free": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": null
+  },
+  "M_local": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "local": true
+  },
+  "M_stress": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stress": 2
+  },
+  "M_flow": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "flow_filter": 1.3
+  },
+  "M_E_delay": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "delay": 1
+  },
+  "M_E_equal": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "equal"
+  },
+  "M_E_touch": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "touch"
+  },
+  "M_E_partial": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "partial"
+  },
+  "M_E_thin": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.005,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_E_bp10": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 10,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_E_half": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.005,
+    "cash": 10000,
+    "model": "res"
+  },
+  "M_E_cash20": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 20000,
+    "model": "res"
+  },
+  "M_E_fast": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "alarm": "fast"
+  },
+  "M_E_wait": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "alarm": "wait"
+  },
+  "M_E_lineonly": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "line_only": true
+  },
+  "M_E_t940": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "recheck": 1
+  },
+  "M_E_t950": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "recheck": 3
+  },
+  "M_E_warn": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "warning": true
+  },
+  "M_E_money": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "money"
+  },
+  "M_E_L": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "L"
+  },
+  "M_E_close": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "close"
+  },
+  "M_E_low": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "use_low": true
+  },
+  "M_E_fixedF": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "fixed"
+  },
+  "M_E_trail": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "trail"
+  },
+  "M_E_target": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "target"
+  },
+  "M_E_open1": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 1
+  },
+  "M_E_stale1": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 1
+  },
+  "M_E_stale2": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 2
+  },
+  "M_E_stale3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 3
+  },
+  "M_E_max8": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "maxdays": 8
+  },
+  "M_E_max12": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "maxdays": 12
+  },
+  "H_E_delay": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "delay": 1
+  },
+  "H_E_equal": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "equal"
+  },
+  "H_E_touch": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "touch"
+  },
+  "H_E_partial": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "scenario": "partial"
+  },
+  "H_E_thin": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.005,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "H_E_bp10": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 10,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res"
+  },
+  "H_E_half": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.005,
+    "cash": 10000,
+    "model": "res"
+  },
+  "H_E_cash20": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 20000,
+    "model": "res"
+  },
+  "H_E_fast": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "alarm": "fast"
+  },
+  "H_E_wait": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "alarm": "wait"
+  },
+  "H_E_lineonly": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "line_only": true
+  },
+  "H_E_t940": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "recheck": 1
+  },
+  "H_E_t950": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "recheck": 3
+  },
+  "H_E_warn": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "warning": true
+  },
+  "H_E_money": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "money"
+  },
+  "H_E_L": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "L"
+  },
+  "H_E_close": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "hard": "close"
+  },
+  "H_E_low": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "use_low": true
+  },
+  "H_E_fixedF": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "fixed"
+  },
+  "H_E_trail": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "trail"
+  },
+  "H_E_target": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "protect": "target"
+  },
+  "H_E_open1": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 1
+  },
+  "H_E_stale1": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 1
+  },
+  "H_E_stale2": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 2
+  },
+  "H_E_stale3": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stale": 3
+  },
+  "H_E_max8": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "maxdays": 8
+  },
+  "H_E_max12": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "maxdays": 12
+  },
+  "M_SIMPLE_delay": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "delay": 1
+  },
+  "M_SIMPLE_equal": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "scenario": "equal"
+  },
+  "M_SIMPLE_touch": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "scenario": "touch"
+  },
+  "M_SIMPLE_partial": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "scenario": "partial"
+  },
+  "M_SIMPLE_thin": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.005,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null
+  },
+  "M_SIMPLE_bp10": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 10,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null
+  },
+  "M_SIMPLE_half": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.005,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null
+  },
+  "M_SIMPLE_cash20": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 20000,
+    "model": "line",
+    "ratio": null
+  },
+  "M_SIMPLE_fast": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "alarm": "fast"
+  },
+  "M_SIMPLE_wait": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "alarm": "wait"
+  },
+  "M_SIMPLE_lineonly": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "line_only": true
+  },
+  "M_SIMPLE_t940": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "recheck": 1
+  },
+  "M_SIMPLE_t950": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "recheck": 3
+  },
+  "M_SIMPLE_warn": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "warning": true
+  },
+  "M_SIMPLE_money": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "hard": "money"
+  },
+  "M_SIMPLE_L": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "hard": "L"
+  },
+  "M_SIMPLE_close": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "hard": "close"
+  },
+  "M_SIMPLE_low": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "use_low": true
+  },
+  "M_SIMPLE_fixedF": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "protect": "fixed"
+  },
+  "M_SIMPLE_trail": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "protect": "trail"
+  },
+  "M_SIMPLE_target": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "protect": "target"
+  },
+  "M_SIMPLE_open1": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "fixed": 1
+  },
+  "M_SIMPLE_stale1": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "stale": 1
+  },
+  "M_SIMPLE_stale2": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "stale": 2
+  },
+  "M_SIMPLE_stale3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "stale": 3
+  },
+  "M_SIMPLE_max8": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "maxdays": 8
+  },
+  "M_SIMPLE_max12": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "maxdays": 12
+  },
+  "M_D_price_delay": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "delay": 1
+  },
+  "M_D_price_equal": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "equal"
+  },
+  "M_D_price_touch": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "touch"
+  },
+  "M_D_price_partial": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "partial"
+  },
+  "M_D_price_thin": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.005,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "M_D_price_bp10": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 10,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "M_D_price_half": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.005,
+    "cash": 10000,
+    "model": "double"
+  },
+  "M_D_price_cash20": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 20000,
+    "model": "double"
+  },
+  "H_D_price_delay": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "delay": 1
+  },
+  "H_D_price_equal": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "equal"
+  },
+  "H_D_price_touch": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "touch"
+  },
+  "H_D_price_partial": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "scenario": "partial"
+  },
+  "H_D_price_thin": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.005,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "H_D_price_bp10": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 10,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double"
+  },
+  "H_D_price_half": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.005,
+    "cash": 10000,
+    "model": "double"
+  },
+  "H_D_price_cash20": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 20000,
+    "model": "double"
+  },
+  "M_E_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 3
+  },
+  "M_SIMPLE_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "ratio": null,
+    "fixed": 3
+  },
+  "H_E_T3": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 3
+  },
+  "M_D_T3": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 3
+  },
+  "M_D_price_T3": {
+    "stage": "D",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "fixed": 3
+  },
+  "M_E_price_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "fixed": 3
+  },
+  "H_D_T3": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 3
+  },
+  "H_D_price_T3": {
+    "stage": "D",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "fixed": 3
+  },
+  "H_E_price_T3": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "double",
+    "fixed": 3
+  },
+  "M_first_T3": {
+    "stage": "E",
+    "arm": "first",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "fixed": 3
+  },
+  "M_line_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "line",
+    "fixed": 3
+  },
+  "M_highflat_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "highflat",
+    "fixed": 3
+  },
+  "M_lag_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "lag",
+    "fixed": 3
+  },
+  "M_dynamic_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "dynamic",
+    "fixed": 3
+  },
+  "M_free_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": null,
+    "fixed": 3
+  },
+  "M_positive_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": 0,
+    "fixed": 3
+  },
+  "M_15_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": 1.5,
+    "fixed": 3
+  },
+  "H_free_T3": {
+    "stage": "E",
+    "arm": "H",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "ratio": null,
+    "fixed": 3
+  },
+  "M_local_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "local": true,
+    "fixed": 3
+  },
+  "M_stress_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "stress": 2,
+    "fixed": 3
+  },
+  "M_flow_T3": {
+    "stage": "E",
+    "arm": "M",
+    "bp": 5,
+    "cap": 0.01,
+    "risk": 0.01,
+    "cash": 10000,
+    "model": "res",
+    "flow_filter": 1.3,
+    "fixed": 3
+  }
+}
