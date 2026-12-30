@@ -1,0 +1,52 @@
+{
+  "allowed": null,
+  "protocol_hash": "9553af64c8fd8322984feab089ec7eb46dbeb8d0797cebcdfa60411b393ea641",
+  "thresholds": {
+    "informative_events": 100,
+    "symbols": 30,
+    "active_months": 12
+  },
+  "train": {
+    "ABC": {
+      "mature_n": 0,
+      "symbols": 0,
+      "months": 0,
+      "net": 0,
+      "dd": 0.0,
+      "n": 0
+    },
+    "N": {
+      "mature_n": 2,
+      "symbols": 2,
+      "months": 2,
+      "net": -2361,
+      "dd": 0.003810455786830147,
+      "n": 2
+    }
+  },
+  "insufficient": [
+    "train_ABC",
+    "train_N",
+    "select_ABC",
+    "select_N"
+  ],
+  "select": {
+    "ABC": {
+      "mature_n": 0,
+      "symbols": 0,
+      "months": 0,
+      "net": 0,
+      "dd": 0.0,
+      "n": 0
+    },
+    "N": {
+      "mature_n": 1,
+      "symbols": 1,
+      "months": 1,
+      "net": -1232,
+      "dd": 0.0012320000000000109,
+      "n": 1
+    }
+  },
+  "reason": "成熟的独立严格成交覆盖不足。禁止拟合。所有组合只用于固定对照。"
+}

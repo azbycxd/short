@@ -1,0 +1,21 @@
+{
+  "old": [
+    29413,
+    4407,
+    308,
+    3,
+    2,
+    0
+  ],
+  "strict_exits": 3,
+  "simultaneous_conflicts": 1,
+  "prefix_D": 135,
+  "prefix_E": 30,
+  "limits": 1614,
+  "orders": 724,
+  "ledger": 214,
+  "daily_nav": 528660,
+  "error_fen": 0,
+  "variants": 99,
+  "accounts": 495
+}

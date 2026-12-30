@@ -1,0 +1,6 @@
+﻿variant,segment,net,nav,realized,open,n,orders,filled,rate,dd,trough,recover,occupied,empty,missed,worst,es,streak,erased,prior5,flip,without3,first_gap,visible_worst
+M_E_1_strict,review,0,1000000,0,0,0,2,0,0.0,0.0,,0,0,721,0,,,0,0,0,0,0,,0
+N_0_strict,review,0,1000000,0,0,0,6,0,0.0,0.0,,0,0,721,1,,,0,0,0,0,0,,0
+N_1_strict,review,0,1000000,0,0,0,2,0,0.0,0.0,,0,0,721,0,,,0,0,0,0,0,,0
+ABC_0_strict,review,0,1000000,0,0,0,3,0,0.0,0.0,,0,0,721,1,,,0,0,0,0,0,,0
+ABC_1_strict,review,0,1000000,0,0,0,1,0,0.0,0.0,,0,0,721,0,,,0,0,0,0,0,,0

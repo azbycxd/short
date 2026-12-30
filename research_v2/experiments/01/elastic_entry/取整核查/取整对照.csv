@@ -1,0 +1,11 @@
+﻿segment,ratio,orders,filled,frozen_net,test_net
+train,0,6,2,-2361,-2361
+select,0,2,1,-1232,-1232
+review,0,6,0,0,0
+extension,0,0,0,0,0
+whole,0,14,3,-3593,-3593
+train,1,0,0,0,0
+select,1,0,0,0,0
+review,1,2,0,0,0
+extension,1,0,0,0,0
+whole,1,2,0,0,0
